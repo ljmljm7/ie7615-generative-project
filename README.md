@@ -16,7 +16,7 @@ caption ──► GPT-2 tokenizer ──► token ids (decoder input and trainin
 | --- | --- | --- | --- |
 | 1 | Dataset preparation, environment setup, image → embedding pipeline, GPT-2 tokenization | Nov 2026 | Done |
 | 2 | CLIP–GPT-2 integration (prefix conditioning), training, baseline captions, decoding strategies | Nov 22 | Done |
-| 3 | BLEU, METEOR, CIDEr, ROUGE-L; parameter sensitivity; full fine-tuning vs. LoRA vs. prefix tuning | Nov 28 | Planned |
+| 3 | BLEU, METEOR, CIDEr, ROUGE-L; parameter sensitivity; full fine-tuning vs. LoRA vs. prefix tuning | Nov 28 | Done |
 | 4 | Final report, captions gallery, slides and demo video | Dec 4 | Planned |
 
 ## Repository structure
